@@ -1,0 +1,19 @@
+Age Group,Product Category,total_revenue
+18-25,Beauty,26320
+18-25,Clothing,22425
+18-25,Electronics,24590
+26-35,Beauty,31240
+26-35,Clothing,39975
+26-35,Electronics,27265
+36-45,Beauty,28405
+36-45,Clothing,29550
+36-45,Electronics,33915
+46-60,Beauty,47540
+46-60,Clothing,48415
+46-60,Electronics,51920
+60+,Beauty,5050
+60+,Clothing,11130
+60+,Electronics,17045
+Under 18,Beauty,4960
+Under 18,Clothing,4085
+Under 18,Electronics,2170
